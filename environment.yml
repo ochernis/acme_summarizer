@@ -1,0 +1,54 @@
+# ============================================
+# environment.yml
+# Acme Communications | Project 3 — Dialogue Summarization
+# Unified environment for both research (Full_Pipeline) and production (Final) notebooks
+# ============================================
+
+name: acme_summarizer
+channels:
+  - defaults
+  - conda-forge
+dependencies:
+  - python=3.9
+  - pip>=23.0
+  - jupyterlab>=4.0
+  - ipykernel>=6.29
+  - pip:
+      # --- Core ML / NLP ---
+      - torch>=2.1.0
+      - transformers>=4.44.0
+      - sentence-transformers>=3.0.1
+      - numpy>=1.24.0
+      - scikit-learn>=1.4.0
+
+      # --- Data Handling ---
+      - datasets>=3.0.0
+      - pandas>=2.2.0
+
+      # --- Evaluation ---
+      - rouge-score>=0.1.2
+      - evaluate>=0.4.1
+
+      # --- Visualization / Utilities ---
+      - matplotlib>=3.8.0
+      - tqdm>=4.66.0
+      - textwrap3>=0.9.2
+
+      # --- Optional: API Integration (ChatGPT & Inference) ---
+      - openai>=1.40.0
+
+      # --- Optional: UI / Deployment ---
+      - streamlit>=1.37.0
+      - accelerate>=0.34.0
+
+# --- Notes ---
+# 💡 To create and activate this environment:
+#     conda env create -f environment.yml
+#     conda activate acme_summarizer
+#
+# ✅ Supports:
+#   • Extractive Summarization (BERT+MMR)
+#   • Abstractive Summarization (BART fine-tuning)
+#   • ChatGPT qualitative evaluation (optional)
+#   • Offline execution on CPU or GPU
+# ============================================

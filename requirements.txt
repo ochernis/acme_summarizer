@@ -1,0 +1,41 @@
+# ============================================
+# Project 3 — Dialogue Summarization (Acme Communications)
+# Combined dependencies for both notebooks:
+#   - Project3_Final.ipynb  (production baseline)
+#   - Project3_Full_Pipeline.ipynb  (research workflow)
+# ============================================
+
+# --- Core ML / NLP ---
+torch>=2.1.0
+transformers>=4.44.0
+sentence-transformers>=3.0.1
+numpy>=1.24.0
+scikit-learn>=1.4.0
+
+# --- Data Handling ---
+datasets>=3.0.0
+pandas>=2.2.0
+
+# --- Evaluation ---
+rouge-score>=0.1.2
+evaluate>=0.4.1
+
+# --- Visualization / Utilities ---
+matplotlib>=3.8.0
+tqdm>=4.66.0
+textwrap3>=0.9.2
+
+# --- Optional: API Integration (ChatGPT & Inference) ---
+openai>=1.40.0
+
+# --- Optional: UI / Deployment ---
+streamlit>=1.37.0
+accelerate>=0.34.0
+
+# --- Notes ---
+# This environment supports:
+#   • Extractive summarization (BERT+MMR)
+#   • Abstractive summarization (BART fine-tuning)
+#   • ChatGPT qualitative comparison (optional)
+#   • Offline-safe execution for CPU or GPU
+# ============================================
